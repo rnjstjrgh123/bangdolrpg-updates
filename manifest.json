@@ -16,8 +16,8 @@
     },
     {
       "path": "versions/rpg-quickplay-fabric-0.18.2-1.21.11/rpg-quickplay-fabric-0.18.2-1.21.11.json",
-      "url": "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/rpg-quickplay-fabric-0.18.2-1.21.11.json",
-      "sha256": "42cb9888967293b4d80c9d2a62800f10d6a3ab6fac37285df2eeeb717049e9"
+      "url": "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/refs/heads/main/rpg-quickplay-fabric-0.18.2-1.21.11.json?cache=20261204-1290",
+      "sha256": "42cb9888967293b4d80c9d2a62800f10a0d6a3ab6fac37285df2eeeb717049e9"
     }
   ]
 }
