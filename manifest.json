@@ -1,13 +1,13 @@
 {
-  "releaseVersion": "1.29.2",
+  "releaseVersion": "1.29.4",
   "minecraftVersion": "1.21.11",
   "fabricLoader": "0.18.2",
   "serverAddress": "scooter-tubeless.tun.ply.gg:65185",
   "files": [
     {
       "path": "mods/rpg-network-ui.jar",
-      "url": "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/refs/heads/main/rpg-network-ui-1.29.2.jar?cache=20261204-1292",
-      "sha256": "7c02721af6f7f591e0055bed2c9204506cb025aba8abe12637fc0311ce114749"
+      "url": "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/refs/heads/main/rpg-network-ui-1.29.4.jar?cache=20261204-1294",
+      "sha256": "4d4e768099bc81308417800ba2c8af987450c726b0ab8ff557bba22eef8b22f8"
     },
     {
       "path": "mods/fabric-api.jar",
