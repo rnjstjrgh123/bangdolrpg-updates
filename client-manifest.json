@@ -1,0 +1,61 @@
+{
+    "releaseVersion":  "20261211-062550",
+    "gameVersion":  "Minecraft 1.21.11 / NeoForge 21.11.48",
+    "files":  [
+                  {
+                      "path":  "mods/akilib-mc1.21.11-neoforge-0.3.1.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/dcb5ae969c3acb5875284861c729dd55f06543006d30daafff5a1172c50e8be5/mods/akilib-mc1.21.11-neoforge-0.3.1.jar",
+                      "sha256":  "dcb5ae969c3acb5875284861c729dd55f06543006d30daafff5a1172c50e8be5"
+                  },
+                  {
+                      "path":  "mods/architectury-19.0.1-neoforge.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/ce3e44b04edf63bde1d92b8b667eefb771c723bedcbf984426b3c3e1a68ae42d/mods/architectury-19.0.1-neoforge.jar",
+                      "sha256":  "ce3e44b04edf63bde1d92b8b667eefb771c723bedcbf984426b3c3e1a68ae42d"
+                  },
+                  {
+                      "path":  "mods/bangdol_fish_compat-1.0.8+1.21.11-neoforge.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/24e91592c1c41642bbf507cf3c604580fa7384e938f405f28de2f44955bafaaa/mods/bangdol_fish_compat-1.0.8%2B1.21.11-neoforge.jar",
+                      "sha256":  "24e91592c1c41642bbf507cf3c604580fa7384e938f405f28de2f44955bafaaa"
+                  },
+                  {
+                      "path":  "mods/fantasy-armor-1.3.1-1.21.11-neoforge.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/6b9c5d0dae0eb42c67108afd6bbe39985930c6de98eabbbfd5e1c8a7de3b514c/mods/fantasy-armor-1.3.1-1.21.11-neoforge.jar",
+                      "sha256":  "6b9c5d0dae0eb42c67108afd6bbe39985930c6de98eabbbfd5e1c8a7de3b514c"
+                  },
+                  {
+                      "path":  "mods/geckolib-neoforge-1.21.11-5.4.6.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/e9be9a1291a2af0f8e0687586681317d79edc3478fbe8f5dd10dbd05f7cd0fb0/mods/geckolib-neoforge-1.21.11-5.4.6.jar",
+                      "sha256":  "e9be9a1291a2af0f8e0687586681317d79edc3478fbe8f5dd10dbd05f7cd0fb0"
+                  },
+                  {
+                      "path":  "mods/neo_greatswords-1.21.11-1.0.3.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/1941aa7854f37a16d948aa3375ab75ea1cf8d51ce7c865853e978f43c3cbd9f4/mods/neo_greatswords-1.21.11-1.0.3.jar",
+                      "sha256":  "1941aa7854f37a16d948aa3375ab75ea1cf8d51ce7c865853e978f43c3cbd9f4"
+                  },
+                  {
+                      "path":  "mods/rpgnetworkui-1.32.5+1.21.11-neoforge.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/7a9cb1b77f1eaaae5f96ccde3e776a89c0bbe97f6f3139b7f8aacc5004e41089/mods/rpgnetworkui-1.32.5%2B1.21.11-neoforge.jar",
+                      "sha256":  "7a9cb1b77f1eaaae5f96ccde3e776a89c0bbe97f6f3139b7f8aacc5004e41089"
+                  },
+                  {
+                      "path":  "mods/SkniroFurniture-1.3.7-1.21.11-NeoForge.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/e63f0d127d2f89550204a815009b57dcd1eacd256d76f185857f44ba9d758f99/mods/SkniroFurniture-1.3.7-1.21.11-NeoForge.jar",
+                      "sha256":  "e63f0d127d2f89550204a815009b57dcd1eacd256d76f185857f44ba9d758f99"
+                  },
+                  {
+                      "path":  "mods/stardew_fishes-1.0.3+1.21.11-neoforge.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/08ad899e2bbb321af139fd72c403d6dc76477cbb292e6854875453170a141ffa/mods/stardew_fishes-1.0.3%2B1.21.11-neoforge.jar",
+                      "sha256":  "08ad899e2bbb321af139fd72c403d6dc76477cbb292e6854875453170a141ffa"
+                  },
+                  {
+                      "path":  "mods/weaponmod-mc1.21.11-neoforge-1.1.3.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/62f692e8f36e02e177cc83f8e8b2e82ad65b7c9d6285ceacf4331930ecd69ff0/mods/weaponmod-mc1.21.11-neoforge-1.1.3.jar",
+                      "sha256":  "62f692e8f36e02e177cc83f8e8b2e82ad65b7c9d6285ceacf4331930ecd69ff0"
+                  },
+                  {
+                      "path":  "mods/weaponry-neoforge-2.7.0+1.21.11.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/147279260f67c84c65270fe892b91870bf07d423f351a1d94573c733cbea4765/mods/weaponry-neoforge-2.7.0%2B1.21.11.jar",
+                      "sha256":  "147279260f67c84c65270fe892b91870bf07d423f351a1d94573c733cbea4765"
+                  }
+              ]
+}
