@@ -1,5 +1,5 @@
 {
-  "releaseVersion": "20261212-125610",
+  "releaseVersion": "20261213-112255",
   "gameVersion": "Minecraft 1.21.11 / NeoForge 21.11.48",
   "files": [
     {
@@ -28,6 +28,11 @@
       "sha256": "e9be9a1291a2af0f8e0687586681317d79edc3478fbe8f5dd10dbd05f7cd0fb0"
     },
     {
+      "path": "mods/iris-neoforge-1.10.8+mc1.21.11.jar",
+      "url": "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/250e04b77edd0cbfeb78b7e458a18154387ee82998a7aef06429b274ba37be98/mods/iris-neoforge-1.10.8%2Bmc1.21.11.jar",
+      "sha256": "250e04b77edd0cbfeb78b7e458a18154387ee82998a7aef06429b274ba37be98"
+    },
+    {
       "path": "mods/neo_greatswords-1.21.11-1.0.3.jar",
       "url": "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/1941aa7854f37a16d948aa3375ab75ea1cf8d51ce7c865853e978f43c3cbd9f4/mods/neo_greatswords-1.21.11-1.0.3.jar",
       "sha256": "1941aa7854f37a16d948aa3375ab75ea1cf8d51ce7c865853e978f43c3cbd9f4"
@@ -43,6 +48,11 @@
       "sha256": "e63f0d127d2f89550204a815009b57dcd1eacd256d76f185857f44ba9d758f99"
     },
     {
+      "path": "mods/sodium-neoforge-0.8.14+mc1.21.11.jar",
+      "url": "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/949101d0bf301796f89a39d71044736cadd5739b27fabe5ae64be040b10e8cae/mods/sodium-neoforge-0.8.14%2Bmc1.21.11.jar",
+      "sha256": "949101d0bf301796f89a39d71044736cadd5739b27fabe5ae64be040b10e8cae"
+    },
+    {
       "path": "mods/stardew_fishes-1.0.3+1.21.11-neoforge.jar",
       "url": "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/08ad899e2bbb321af139fd72c403d6dc76477cbb292e6854875453170a141ffa/mods/stardew_fishes-1.0.3%2B1.21.11-neoforge.jar",
       "sha256": "08ad899e2bbb321af139fd72c403d6dc76477cbb292e6854875453170a141ffa"
@@ -56,6 +66,11 @@
       "path": "mods/weaponry-neoforge-2.7.0+1.21.11.jar",
       "url": "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/147279260f67c84c65270fe892b91870bf07d423f351a1d94573c733cbea4765/mods/weaponry-neoforge-2.7.0%2B1.21.11.jar",
       "sha256": "147279260f67c84c65270fe892b91870bf07d423f351a1d94573c733cbea4765"
+    },
+    {
+      "path": "shaderpacks/사용법.txt",
+      "url": "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/459c1fafe7255ee219fa51993d2a577999b27f6868c921d3b446bf7ab7414938/shaderpacks/%EC%82%AC%EC%9A%A9%EB%B2%95.txt",
+      "sha256": "459c1fafe7255ee219fa51993d2a577999b27f6868c921d3b446bf7ab7414938"
     }
   ]
 }
