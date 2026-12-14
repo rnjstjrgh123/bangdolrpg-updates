@@ -1,5 +1,5 @@
 {
-  "releaseVersion": "20261214-072902",
+  "releaseVersion": "20261214-102651",
   "gameVersion": "Minecraft 1.21.11 / NeoForge 21.11.48",
   "files": [
     {
@@ -38,9 +38,9 @@
       "sha256": "1941aa7854f37a16d948aa3375ab75ea1cf8d51ce7c865853e978f43c3cbd9f4"
     },
     {
-      "path": "mods/rpgnetworkui-1.32.10+1.21.11-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/43a7c6108a94341548fff144f2c9331017fc0c58d3b6271121e9026ee432873d/mods/rpgnetworkui-1.32.10%2B1.21.11-neoforge.jar",
-      "sha256": "43a7c6108a94341548fff144f2c9331017fc0c58d3b6271121e9026ee432873d"
+      "path": "mods/rpgnetworkui-1.32.11+1.21.11-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/b0d27bd6f29c51c8f088a9d472480b0ec05e3aa92baa67c730b33638ddb92322/mods/rpgnetworkui-1.32.11%2B1.21.11-neoforge.jar",
+      "sha256": "b0d27bd6f29c51c8f088a9d472480b0ec05e3aa92baa67c730b33638ddb92322"
     },
     {
       "path": "mods/SkniroFurniture-1.3.7-1.21.11-NeoForge.jar",
