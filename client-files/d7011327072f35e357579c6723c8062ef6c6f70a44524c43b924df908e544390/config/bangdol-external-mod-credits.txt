@@ -1,0 +1,12 @@
+External NeoForge mods for Minecraft 1.21.11
+Immersive Weapons | MIT | https://github.com/AnonymousHacker1279/ImmersiveWeapons
+Enhanced Farming | MIT | https://github.com/Mrbysco/Enhanced-Farming
+Armor of the Ages | MIT | https://github.com/Dawn-of-Time-Project/armoroftheages
+Mutant Monsters | AGPL-3.0-only | https://github.com/Fuzss/mutantmonsters
+OpenPortals | MIT | https://github.com/AnonymousHacker1279/OpenPortals
+Puzzles Lib | MPL-2.0 | https://github.com/Fuzss/puzzleslib
+TerraBlender | LGPL-3.0-only | https://github.com/Glitchfiend/TerraBlender
+YetAnotherConfigLib | LGPL-3.0-or-later | https://github.com/isXander/YetAnotherConfigLib
+
+Original upstream jars are distributed unchanged. Source and license terms
+are available from the linked upstream repositories.

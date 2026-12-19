@@ -1,7 +1,12 @@
 {
-    "releaseVersion":  "20261219-094353",
+    "releaseVersion":  "20261219-102900",
     "gameVersion":  "Minecraft 1.21.11 / NeoForge 21.11.48",
     "files":  [
+                  {
+                      "path":  "config/bangdol-external-mod-credits.txt",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/d7011327072f35e357579c6723c8062ef6c6f70a44524c43b924df908e544390/config/bangdol-external-mod-credits.txt",
+                      "sha256":  "d7011327072f35e357579c6723c8062ef6c6f70a44524c43b924df908e544390"
+                  },
                   {
                       "path":  "mods/akilib-mc1.21.11-neoforge-0.3.1.jar",
                       "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/dcb5ae969c3acb5875284861c729dd55f06543006d30daafff5a1172c50e8be5/mods/akilib-mc1.21.11-neoforge-0.3.1.jar",
@@ -13,9 +18,19 @@
                       "sha256":  "ce3e44b04edf63bde1d92b8b667eefb771c723bedcbf984426b3c3e1a68ae42d"
                   },
                   {
+                      "path":  "mods/armoroftheages-neoforge-1.21.11-1.6.0.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/9211666e25ccc3e5b5cb0707444a499a85c417f059eaff45d3cff5c9256545e5/mods/armoroftheages-neoforge-1.21.11-1.6.0.jar",
+                      "sha256":  "9211666e25ccc3e5b5cb0707444a499a85c417f059eaff45d3cff5c9256545e5"
+                  },
+                  {
                       "path":  "mods/bangdol_fish_compat-1.0.8+1.21.11-neoforge.jar",
                       "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/24e91592c1c41642bbf507cf3c604580fa7384e938f405f28de2f44955bafaaa/mods/bangdol_fish_compat-1.0.8%2B1.21.11-neoforge.jar",
                       "sha256":  "24e91592c1c41642bbf507cf3c604580fa7384e938f405f28de2f44955bafaaa"
+                  },
+                  {
+                      "path":  "mods/Enhanced-Farming-1.21.11-10.0.0.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/e6325f8b6288e1b17de20e7fd61460397d58c4830069f8275879eac29ab6e7c5/mods/Enhanced-Farming-1.21.11-10.0.0.jar",
+                      "sha256":  "e6325f8b6288e1b17de20e7fd61460397d58c4830069f8275879eac29ab6e7c5"
                   },
                   {
                       "path":  "mods/fantasy-armor-1.3.1-1.21.11-neoforge.jar",
@@ -28,9 +43,19 @@
                       "sha256":  "e9be9a1291a2af0f8e0687586681317d79edc3478fbe8f5dd10dbd05f7cd0fb0"
                   },
                   {
+                      "path":  "mods/immersiveweapons-1.21.11-1.36.0.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/5f5ce8e8d7bd5f60d4acc2b9de47119d7011fcfb353ca5f679c21a824e6be7ea/mods/immersiveweapons-1.21.11-1.36.0.jar",
+                      "sha256":  "5f5ce8e8d7bd5f60d4acc2b9de47119d7011fcfb353ca5f679c21a824e6be7ea"
+                  },
+                  {
                       "path":  "mods/iris-neoforge-1.10.8+mc1.21.11.jar",
                       "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/250e04b77edd0cbfeb78b7e458a18154387ee82998a7aef06429b274ba37be98/mods/iris-neoforge-1.10.8%2Bmc1.21.11.jar",
                       "sha256":  "250e04b77edd0cbfeb78b7e458a18154387ee82998a7aef06429b274ba37be98"
+                  },
+                  {
+                      "path":  "mods/MutantMonsters-v21.11.2-mc1.21.11-NeoForge.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/501a430c40be7161f3836a2a365d3add0eb38bbb88b15aeb443ce831ee09d545/mods/MutantMonsters-v21.11.2-mc1.21.11-NeoForge.jar",
+                      "sha256":  "501a430c40be7161f3836a2a365d3add0eb38bbb88b15aeb443ce831ee09d545"
                   },
                   {
                       "path":  "mods/neo_greatswords-1.21.11-1.0.3.jar",
@@ -38,9 +63,19 @@
                       "sha256":  "1941aa7854f37a16d948aa3375ab75ea1cf8d51ce7c865853e978f43c3cbd9f4"
                   },
                   {
-                      "path":  "mods/rpgnetworkui-1.32.17+1.21.11-neoforge.jar",
-                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/70702d437cb3e5e19b2270b8b3ce630a350f20e68d9e42cbfed10de196c9833f/mods/rpgnetworkui-1.32.17%2B1.21.11-neoforge.jar",
-                      "sha256":  "70702d437cb3e5e19b2270b8b3ce630a350f20e68d9e42cbfed10de196c9833f"
+                      "path":  "mods/openportals-1.21.11-1.1.0.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/d4d8f2a25d5bab30791e7e3ab60d23419c22a5947ab49a5b8aa9dbff6eb0a346/mods/openportals-1.21.11-1.1.0.jar",
+                      "sha256":  "d4d8f2a25d5bab30791e7e3ab60d23419c22a5947ab49a5b8aa9dbff6eb0a346"
+                  },
+                  {
+                      "path":  "mods/PuzzlesLib-v21.11.13-mc1.21.11-NeoForge.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/819b516884a9ea6b66cfd2a8a6410e8956a06119df0a8935593e5a49361c6a96/mods/PuzzlesLib-v21.11.13-mc1.21.11-NeoForge.jar",
+                      "sha256":  "819b516884a9ea6b66cfd2a8a6410e8956a06119df0a8935593e5a49361c6a96"
+                  },
+                  {
+                      "path":  "mods/rpgnetworkui-1.32.18+1.21.11-neoforge.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/61fe016810256e40d750f3f9f29e7afca08d841fbf55b72a4371433bb87aa0ec/mods/rpgnetworkui-1.32.18%2B1.21.11-neoforge.jar",
+                      "sha256":  "61fe016810256e40d750f3f9f29e7afca08d841fbf55b72a4371433bb87aa0ec"
                   },
                   {
                       "path":  "mods/SkniroFurniture-1.3.7-1.21.11-NeoForge.jar",
@@ -58,6 +93,11 @@
                       "sha256":  "08ad899e2bbb321af139fd72c403d6dc76477cbb292e6854875453170a141ffa"
                   },
                   {
+                      "path":  "mods/TerraBlender-neoforge-1.21.11-21.11.0.0.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/8adb9fb1102cb08a2870b8498b1f013f48090ee09c40b63aa9f7cb9b09be2414/mods/TerraBlender-neoforge-1.21.11-21.11.0.0.jar",
+                      "sha256":  "8adb9fb1102cb08a2870b8498b1f013f48090ee09c40b63aa9f7cb9b09be2414"
+                  },
+                  {
                       "path":  "mods/weaponmod-mc1.21.11-neoforge-1.1.3.jar",
                       "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/62f692e8f36e02e177cc83f8e8b2e82ad65b7c9d6285ceacf4331930ecd69ff0/mods/weaponmod-mc1.21.11-neoforge-1.1.3.jar",
                       "sha256":  "62f692e8f36e02e177cc83f8e8b2e82ad65b7c9d6285ceacf4331930ecd69ff0"
@@ -66,6 +106,11 @@
                       "path":  "mods/weaponry-neoforge-2.7.0+1.21.11.jar",
                       "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/147279260f67c84c65270fe892b91870bf07d423f351a1d94573c733cbea4765/mods/weaponry-neoforge-2.7.0%2B1.21.11.jar",
                       "sha256":  "147279260f67c84c65270fe892b91870bf07d423f351a1d94573c733cbea4765"
+                  },
+                  {
+                      "path":  "mods/yet_another_config_lib_v3-3.8.2+1.21.11-neoforge.jar",
+                      "url":  "https://raw.githubusercontent.com/rnjstjrgh123/bangdolrpg-updates/main/client-files/4a2c68111d22cfe9f1d29d3aa19ab4cf89ef19eaef29c97b6398a4bec745d113/mods/yet_another_config_lib_v3-3.8.2%2B1.21.11-neoforge.jar",
+                      "sha256":  "4a2c68111d22cfe9f1d29d3aa19ab4cf89ef19eaef29c97b6398a4bec745d113"
                   },
                   {
                       "path":  "shaderpacks/사용법.txt",
